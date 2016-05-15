@@ -3,7 +3,9 @@ Mapmaker 3.0 Project
 [Welcome](https://github.com/Vorlonagent/Mapmaker3/wiki/Welcome)
 
 Project Breakdown
-1. Learning the Tools - Write small code snippets and post them to Github.  Push and pull on the game engine to insure it can do what we want.
+1. Learning the Tools
+
+Write small code snippets and post them to Github.  Push and pull on the game engine to insure it can do what we want.
 
    a. Hello world?
 
