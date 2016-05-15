@@ -8,8 +8,13 @@ Project Breakdown
    a. Hello world?
 
    b. Show a counter pivoting to all 6 hex directions
+
    c. Show a counter cycling through color combinations.
+
    d. RenPy display limits: How many characters can we have on the screen?
+
    d. Data Structures and RenPy.  How complex can we get?
+
    e. How do we integrate player orders?
+
    f. Play with rollback feature.  What can/should we do with it?
